@@ -1,0 +1,4 @@
+# Netlify (DP-8) : la racine redirige vers la langue du navigateur, français par défaut.
+# Le « ! » force la règle alors qu'un fichier index.html existe à la racine (repli statique).
+/  /en/  302!  Language=en
+/  /fr/  302!

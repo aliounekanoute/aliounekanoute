@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /design-tokens/
+
+Sitemap: https://deval.cloud/sitemap-index.xml

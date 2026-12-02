@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <!-- Monogramme « AK » du Figma (composant Logo), couleurs du thème clair ou sombre du navigateur. -->
+  <style>
+    .fond { fill: #2952cc; }
+    .lettres { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .fond { fill: #7a9bff; }
+      .lettres { fill: #0a1420; }
+    }
+  </style>
+  <path class="fond" d="M0 10C0 4.47715 4.47715 0 10 0H30C35.5228 0 40 4.47715 40 10V30C40 35.5228 35.5228 40 30 40H10C4.47715 40 0 35.5228 0 30V10Z"/>
+  <path class="lettres" d="M7.92 26.5L11.92 12.5H15.72L19.7 26.5H17.48L16.56 23.2H11.08L10.16 26.5H7.92ZM11.62 21.2H16.02L13.98 13.84H13.66L11.62 21.2ZM21.5967 26.5V12.5H23.7567V18.32H24.0767L29.2967 12.5H32.1167L25.7967 19.4L32.3367 26.5H29.4367L24.0767 20.56H23.7567V26.5H21.5967Z"/>
+</svg>
