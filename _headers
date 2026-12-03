@@ -1,0 +1,22 @@
+# Netlify (DP-26) : en-têtes de cache.
+# Fichiers de build versionnés par Astro (nom avec empreinte) : cache d'un an, immuables.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Icônes, manifeste et images de partage : noms fixes, cache d'une semaine.
+/favicon.svg
+  Cache-Control: public, max-age=604800
+/favicon.ico
+  Cache-Control: public, max-age=604800
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+/icons/*
+  Cache-Control: public, max-age=604800
+/site.webmanifest
+  Cache-Control: public, max-age=604800
+/og/*
+  Cache-Control: public, max-age=604800
+
+# CV : mis à jour sans changer de nom, revalidés à chaque visite.
+/cv/*
+  Cache-Control: public, max-age=0, must-revalidate
